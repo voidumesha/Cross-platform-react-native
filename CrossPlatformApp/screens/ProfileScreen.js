@@ -55,12 +55,13 @@ const styles = StyleSheet.create({
     flex: 1, 
     justifyContent: 'center', 
     alignItems: 'center', 
-    backgroundColor: '#E8F0F2' 
+    backgroundColor: '#E8F0F2', 
+    
   },
   infoContainer: { 
     flexDirection: 'row', 
     justifyContent: 'space-between', 
-    width: '80%', 
+    
     marginBottom: 20 
   },
   label: { 
@@ -72,17 +73,18 @@ const styles = StyleSheet.create({
     color: '#666' 
   },
   buttonContainer: { 
-    flexDirection: 'row', 
-    justifyContent: 'space-between', 
-    width: '80%', 
+    justifyContent: 'center', 
+    alignItems: 'center', 
+    width: '50%', 
     marginTop: 20 
   },
   button: { 
     backgroundColor: '#03A9F4', 
     padding: 10, 
     borderRadius: 10, 
-    width: '45%', 
-    alignItems: 'center' 
+    width: '50%', 
+    alignItems: 'center', 
+    marginBottom: 10 
   },
   buttonText: { 
     color: '#fff', 
